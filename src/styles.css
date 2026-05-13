@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  padding: 2rem;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #38bdf8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.count {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.severity {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.high .severity {
+  background: orange;
+}
+
+.medium .severity {
+  background: gold;
+  color: black;
+}
+
+.critical .severity {
+  background: crimson;
+}
+
+.logs {
+  margin-top: 2rem;
+  background: #111827;
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.logs ul {
+  padding-left: 1.2rem;
+}
+
+.logs li {
+  margin-bottom: 0.8rem;
+}
